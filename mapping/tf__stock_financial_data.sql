@@ -108,7 +108,6 @@ stock_financial_quarterly as (
         cf_32000 as net_operating_cashflow, -- Net cash from operating activities
         -- dividend (cash outflows, recorded as negative)
         0 - (cf_600142 + cf_33600) as dividend,
-
         # stock infos
         eom_values.exchange,
         eom_values.listed_date,
